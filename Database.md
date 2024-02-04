@@ -16,8 +16,12 @@ This is defaultly disabled and user has to enable it if needed.
 12.	monitoringEnable: A flag indicating whether monitoring of database connections is enabled.
 If this is enabled, database will be checked every second, whether it is in the active state or not, this check is highly needed to frequently check database. It will try to reconnect if database connection is failed . 
 By default, monitoring will be in disabled state, user has to explicitly enable it if needed 
+
+
 retry: The number of retry attempts in case of a connection failure. 
 In case of database connection failure, it will retry as many times given as retry value 
+
+
 retryDuration: The duration to wait between retry attempts.
 
 
